@@ -1,0 +1,782 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Start Screen",
+      "clip": true,
+      "width": 1280,
+      "height": 720,
+      "fill": "#FFF8E6",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Y37jo",
+          "x": 78,
+          "y": 58,
+          "name": "decoSun",
+          "width": 220,
+          "height": 220,
+          "fill": "#FFD968",
+          "cornerRadius": 110
+        },
+        {
+          "type": "frame",
+          "id": "NNHFF",
+          "x": 1020,
+          "y": 74,
+          "name": "decoCloud",
+          "width": 180,
+          "height": 132,
+          "fill": "#FFFFFF",
+          "cornerRadius": 66
+        },
+        {
+          "type": "frame",
+          "id": "hp5p6",
+          "x": 0,
+          "y": 620,
+          "name": "decoGround",
+          "width": 1280,
+          "height": 100,
+          "fill": "#BFEA8C"
+        },
+        {
+          "type": "frame",
+          "id": "jcQFO",
+          "x": 350,
+          "y": 100,
+          "name": "startCard",
+          "width": 580,
+          "height": 500,
+          "fill": "#FFFFFF",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "coXQA",
+              "x": 146,
+              "y": 46,
+              "name": "titleText",
+              "fill": "#2F2A1F",
+              "content": "KEY HOP",
+              "fontFamily": "Inter",
+              "fontSize": 74,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "IAexC",
+              "x": 140,
+              "y": 140,
+              "name": "subtitleText",
+              "fill": "#5B4A2E",
+              "content": "Arrow-key rhythm adventure",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "HvjE8",
+              "x": 122,
+              "y": 182,
+              "name": "promptText",
+              "fill": "#7C6A4B",
+              "content": "Hit the shown direction on each beat",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "FQ3dd",
+              "x": 150,
+              "y": 230,
+              "name": "keyCard",
+              "width": 280,
+              "height": 112,
+              "fill": "#FFF8DD",
+              "cornerRadius": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "1kUMY",
+                  "x": 128,
+                  "y": 8,
+                  "name": "keyUp",
+                  "fill": "#2F2A1F",
+                  "content": "↑",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "3mqf3",
+                  "x": 72,
+                  "y": 52,
+                  "name": "keyLeft",
+                  "fill": "#2F2A1F",
+                  "content": "←",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "uuT2z",
+                  "x": 128,
+                  "y": 52,
+                  "name": "keyDown",
+                  "fill": "#2F2A1F",
+                  "content": "↓",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "2rurw",
+                  "x": 184,
+                  "y": 52,
+                  "name": "keyRight",
+                  "fill": "#2F2A1F",
+                  "content": "→",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "17gjs",
+              "x": 130,
+              "y": 374,
+              "name": "startButton",
+              "width": 320,
+              "height": 78,
+              "fill": "#FF944D",
+              "cornerRadius": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zLO1C",
+                  "x": 18,
+                  "y": 24,
+                  "name": "startButtonText",
+                  "fill": "#FFFFFF",
+                  "content": "PRESS ENTER TO START",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "smfw0",
+              "x": 196,
+              "y": 464,
+              "name": "smallTip",
+              "fill": "#8B7A5F",
+              "content": "1 game = 90 seconds",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "qP1zF",
+      "x": 1320,
+      "y": 0,
+      "name": "Gameplay Screen",
+      "clip": true,
+      "width": 1280,
+      "height": 720,
+      "fill": "#EAF8FF",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "2YN9H",
+          "x": 92,
+          "y": 70,
+          "name": "gSkyBubble",
+          "width": 180,
+          "height": 180,
+          "fill": "#BCEAFF",
+          "cornerRadius": 90
+        },
+        {
+          "type": "frame",
+          "id": "VQSu6",
+          "x": 1000,
+          "y": 94,
+          "name": "gCloudOne",
+          "width": 190,
+          "height": 104,
+          "fill": "#FFFFFF",
+          "cornerRadius": 52
+        },
+        {
+          "type": "frame",
+          "id": "iMtb9",
+          "x": 0,
+          "y": 638,
+          "name": "gGround",
+          "width": 1280,
+          "height": 82,
+          "fill": "#9ED77D"
+        },
+        {
+          "type": "frame",
+          "id": "kXMoy",
+          "x": 360,
+          "y": 120,
+          "name": "gTrack",
+          "width": 560,
+          "height": 500,
+          "fill": "#2D3F56",
+          "cornerRadius": 34,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "MfifN",
+              "x": 186,
+              "y": 0,
+              "name": "gLaneOne",
+              "width": 6,
+              "height": 500,
+              "fill": "#5D7698"
+            },
+            {
+              "type": "frame",
+              "id": "QJ5PA",
+              "x": 372,
+              "y": 0,
+              "name": "gLaneTwo",
+              "width": 6,
+              "height": 500,
+              "fill": "#5D7698"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Kzzcn",
+          "x": 585,
+          "y": 248,
+          "name": "gBeatRing",
+          "width": 110,
+          "height": 110,
+          "fill": "#FFFFFF",
+          "cornerRadius": 55,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "zNBLP",
+              "x": 38,
+              "y": 24,
+              "name": "gBeatArrow",
+              "fill": "#2D3F56",
+              "content": "←",
+              "fontFamily": "Inter",
+              "fontSize": 52,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NfoUZ",
+          "x": 40,
+          "y": 24,
+          "name": "gHud",
+          "width": 1200,
+          "height": 78,
+          "fill": "#FFFFFF",
+          "cornerRadius": 24,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "iqJQp",
+              "x": 26,
+              "y": 14,
+              "name": "gScoreLabel",
+              "fill": "#6286A2",
+              "content": "SCORE",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "ekJtG",
+              "x": 24,
+              "y": 36,
+              "name": "gScoreValue",
+              "fill": "#243246",
+              "content": "012450",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "zBo5Y",
+              "x": 284,
+              "y": 14,
+              "name": "gComboLabel",
+              "fill": "#6286A2",
+              "content": "COMBO",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "6uVnw",
+              "x": 282,
+              "y": 36,
+              "name": "gComboValue",
+              "fill": "#FF8E40",
+              "content": "x37",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "gW6Je",
+              "x": 536,
+              "y": 14,
+              "name": "gLifeLabel",
+              "fill": "#6286A2",
+              "content": "LIFE",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "pTCkS",
+              "x": 534,
+              "y": 36,
+              "name": "gLifeValue",
+              "fill": "#FF5A7A",
+              "content": "♥♥♥",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "7VwSp",
+              "x": 1020,
+              "y": 14,
+              "name": "gTimeLabel",
+              "fill": "#6286A2",
+              "content": "TIME",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "grTah",
+              "x": 1002,
+              "y": 36,
+              "name": "gTimeValue",
+              "fill": "#243246",
+              "content": "01:08",
+              "fontFamily": "Inter",
+              "fontSize": 30,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "mC4XO",
+          "x": 500,
+          "y": 392,
+          "name": "gFeedbackCard",
+          "width": 280,
+          "height": 74,
+          "fill": "#FFF3D3",
+          "cornerRadius": 20,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "Coh4Y",
+              "x": 74,
+              "y": 18,
+              "name": "gFeedbackText",
+              "fill": "#FF8E40",
+              "content": "PERFECT!",
+              "fontFamily": "Inter",
+              "fontSize": 34,
+              "fontWeight": "800"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jpJop",
+          "x": 614,
+          "y": 538,
+          "name": "gCharacter",
+          "width": 52,
+          "height": 72,
+          "fill": "#FFD968",
+          "cornerRadius": 24
+        },
+        {
+          "type": "frame",
+          "id": "wNS3P",
+          "x": 974,
+          "y": 608,
+          "name": "gLegend",
+          "width": 286,
+          "height": 78,
+          "fill": "#FFFFFF",
+          "cornerRadius": 22,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "d6wcS",
+              "x": 24,
+              "y": 26,
+              "name": "gLegendText",
+              "fill": "#2D3F56",
+              "content": "Arrow Keys to Match",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "giZeI",
+          "x": 52,
+          "y": 664,
+          "name": "gHelper",
+          "fill": "#3D6280",
+          "content": "Stay in rhythm to keep your combo alive",
+          "fontFamily": "Inter",
+          "fontSize": 20,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "lYkMD",
+      "x": 2640,
+      "y": 0,
+      "name": "Result Screen",
+      "clip": true,
+      "width": 1280,
+      "height": 720,
+      "fill": "#FFF1F5",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "TG3sA",
+          "x": 96,
+          "y": 84,
+          "name": "rBubbleOne",
+          "width": 170,
+          "height": 170,
+          "fill": "#FFD7E4",
+          "cornerRadius": 85
+        },
+        {
+          "type": "frame",
+          "id": "YyQar",
+          "x": 1038,
+          "y": 104,
+          "name": "rBubbleTwo",
+          "width": 190,
+          "height": 120,
+          "fill": "#FFFFFF",
+          "cornerRadius": 60
+        },
+        {
+          "type": "frame",
+          "id": "cgxRb",
+          "x": 0,
+          "y": 640,
+          "name": "rGround",
+          "width": 1280,
+          "height": 80,
+          "fill": "#BFEA8C"
+        },
+        {
+          "type": "frame",
+          "id": "2z2tm",
+          "x": 330,
+          "y": 90,
+          "name": "rCard",
+          "width": 620,
+          "height": 540,
+          "fill": "#FFFFFF",
+          "cornerRadius": 36,
+          "layout": "none",
+          "children": [
+            {
+              "type": "text",
+              "id": "UvNvr",
+              "x": 164,
+              "y": 44,
+              "name": "rTitle",
+              "fill": "#2E2440",
+              "content": "ROUND OVER!",
+              "fontFamily": "Inter",
+              "fontSize": 62,
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "3jo45",
+              "x": 166,
+              "y": 116,
+              "name": "rSubtitle",
+              "fill": "#6B567F",
+              "content": "Great rhythm run, keep hopping!",
+              "fontFamily": "Inter",
+              "fontSize": 24,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "MVUFo",
+              "x": 180,
+              "y": 158,
+              "name": "rScoreBox",
+              "width": 260,
+              "height": 120,
+              "fill": "#FFF3D8",
+              "cornerRadius": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iBlvv",
+                  "x": 88,
+                  "y": 18,
+                  "name": "rScoreLabel",
+                  "fill": "#A27C3B",
+                  "content": "SCORE",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Uy3qR",
+                  "x": 42,
+                  "y": 52,
+                  "name": "rScoreValue",
+                  "fill": "#2E2440",
+                  "content": "024560",
+                  "fontFamily": "Inter",
+                  "fontSize": 44,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xBssT",
+              "x": 72,
+              "y": 308,
+              "name": "rStatA",
+              "width": 150,
+              "height": 70,
+              "fill": "#EAF8FF",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZCV35",
+                  "x": 26,
+                  "y": 23,
+                  "name": "rStatAText",
+                  "fill": "#2C5A76",
+                  "content": "Perfect 82",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gcxPz",
+              "x": 236,
+              "y": 308,
+              "name": "rStatB",
+              "width": 150,
+              "height": 70,
+              "fill": "#E9FBEA",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xEMOo",
+                  "x": 34,
+                  "y": 23,
+                  "name": "rStatBText",
+                  "fill": "#2F7A45",
+                  "content": "Combo 57",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jmnFS",
+              "x": 400,
+              "y": 308,
+              "name": "rStatC",
+              "width": 150,
+              "height": 70,
+              "fill": "#FFE8EF",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2jKGS",
+                  "x": 38,
+                  "y": 23,
+                  "name": "rStatCText",
+                  "fill": "#A04268",
+                  "content": "Hit 89%",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5Y6hp",
+              "x": 132,
+              "y": 398,
+              "name": "rBestBar",
+              "width": 356,
+              "height": 68,
+              "fill": "#EEF6FF",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "6ncEu",
+                  "x": 74,
+                  "y": 21,
+                  "name": "rBestText",
+                  "fill": "#2D3F56",
+                  "content": "BEST SCORE 031420",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ayJND",
+              "x": 132,
+              "y": 480,
+              "name": "rRetryBtn",
+              "width": 170,
+              "height": 64,
+              "fill": "#FF944D",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "J6sDh",
+                  "x": 40,
+                  "y": 18,
+                  "name": "rRetryText",
+                  "fill": "#FFFFFF",
+                  "content": "RETRY",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1m70d",
+              "x": 318,
+              "y": 480,
+              "name": "rHomeBtn",
+              "width": 170,
+              "height": 64,
+              "fill": "#FFFFFF",
+              "cornerRadius": 20,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2kf9I",
+                  "x": 44,
+                  "y": 18,
+                  "name": "rHomeText",
+                  "fill": "#2D3F56",
+                  "content": "HOME",
+                  "fontFamily": "Inter",
+                  "fontSize": 24,
+                  "fontWeight": "800"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "2Z28i",
+          "x": 440,
+          "y": 666,
+          "name": "rTip",
+          "fill": "#5F5A73",
+          "content": "Press Enter to replay instantly",
+          "fontFamily": "Inter",
+          "fontSize": 22,
+          "fontWeight": "700"
+        }
+      ]
+    }
+  ]
+}
